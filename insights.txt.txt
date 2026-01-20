@@ -1,0 +1,5 @@
+1. While analyzing revenue by product, I noticed that only a limited number of tracks contribute most of the total sales. This shows that revenue is not evenly distributed and a few popular products drive a large portion of income.
+
+2. From the category-wise (genre) revenue analysis, genres like Rock and Jazz appear to generate higher revenue compared to others. This suggests that customer preference is stronger for these genres and they could be focused on more in promotions.
+
+3. Using a LEFT JOIN, I found that there are customers who have never placed any orders. This indicates a potential business opportunity to understand why these customers did not convert and to target them with marketing or engagement strategies.
